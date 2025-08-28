@@ -15,9 +15,9 @@ function getLink(identifier, website) {
 		case 'goodreads':
 			return `https://www.goodreads.com/search?query=${identifier}`;
 		case 'amazon':
-      return `http://www.amazon.com/dp/${ISBN.get10(identifier)}?tag=thcdex-21`;
+      return `http://www.amazon.uk/dp/${ISBN.get10(identifier)}?tag=thcdex-21`;
 		case 'bookdepository':
-			return `http://bookdepository.com/search?searchTerm=${identifier}&a_id=char`;
+      return `http://www.amazon.uk/dp/${ISBN.get10(identifier)}?tag=thcdex-21`;
 		case 'chareads':
 		default:
 			return `http://char.reviews/book/${identifier}`;
