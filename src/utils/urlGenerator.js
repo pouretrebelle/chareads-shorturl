@@ -15,12 +15,12 @@ function getLink(identifier, website) {
 		case 'goodreads':
 			return `https://www.goodreads.com/search?query=${identifier}`;
 		case 'amazon':
-      return `http://www.amazon.uk/dp/${ISBN.get10(identifier)}?tag=thcdex-21`;
-		case 'bookdepository':
-      return `http://www.amazon.uk/dp/${ISBN.get10(identifier)}?tag=thcdex-21`;
+      return `https://www.amazon.co.uk/dp/${ISBN.get10(identifier)}?tag=thcdex-21`;
+	case 'bookdepository':
+      return `https://www.amazon.co.uk/dp/${ISBN.get10(identifier)}?tag=thcdex-21`;
 		case 'chareads':
 		default:
-			return `http://char.reviews/book/${identifier}`;
+			return `https://char.reviews/book/${identifier}`;
 	}
 }
 

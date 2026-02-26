@@ -21,7 +21,7 @@ describe('Redirect Routes', () => {
         .get('/3gswbvkus')
         .expect(301);
 
-      expect(response.headers.location).toBe('http://char.reviews/book/3gswbvkus');
+      expect(response.headers.location).toBe('https://char.reviews/book/3gswbvkus');
     });
 
     it('should redirect slug to Amazon', async () => {
@@ -29,7 +29,7 @@ describe('Redirect Routes', () => {
         .get('/3gswbvkus/amazon')
         .expect(301);
 
-      expect(response.headers.location).toBe('http://www.amazon.com/dp/0061120081?tag=chareads-20');
+      expect(response.headers.location).toBe('https://www.amazon.co.uk/dp/0061120081?tag=thcdex-21');
     });
 
     it('should redirect slug to Goodreads', async () => {
@@ -45,7 +45,7 @@ describe('Redirect Routes', () => {
         .get('/3gswbvkus/bookdepository')
         .expect(301);
 
-      expect(response.headers.location).toBe('http://bookdepository.com/search?searchTerm=9780061120084&a_id=char');
+      expect(response.headers.location).toBe('https://www.amazon.co.uk/dp/0061120081?tag=thcdex-21');
     });
   });
 
@@ -55,7 +55,7 @@ describe('Redirect Routes', () => {
         .get('/9780061120084')
         .expect(301);
 
-      expect(response.headers.location).toBe('http://char.reviews/book/3gswbvkus');
+      expect(response.headers.location).toBe('https://char.reviews/book/3gswbvkus');
     });
 
     it('should redirect ISBN-13 to Amazon', async () => {
@@ -63,7 +63,7 @@ describe('Redirect Routes', () => {
         .get('/9780061120084/amazon')
         .expect(301);
 
-      expect(response.headers.location).toBe('http://www.amazon.com/dp/0061120081?tag=chareads-20');
+      expect(response.headers.location).toBe('https://www.amazon.co.uk/dp/0061120081?tag=thcdex-21');
     });
 
     it('should redirect ISBN-10 to Amazon', async () => {
@@ -71,7 +71,7 @@ describe('Redirect Routes', () => {
         .get('/0061120081/amazon')
         .expect(301);
 
-      expect(response.headers.location).toBe('http://www.amazon.com/dp/0061120081?tag=chareads-20');
+      expect(response.headers.location).toBe('https://www.amazon.co.uk/dp/0061120081?tag=thcdex-21');
     });
   });
 
@@ -89,7 +89,7 @@ describe('Redirect Routes', () => {
         .get('/3gswbvkus/amzn')
         .expect(301);
 
-      expect(response.headers.location).toBe('http://www.amazon.com/dp/0061120081?tag=chareads-20');
+      expect(response.headers.location).toBe('https://www.amazon.co.uk/dp/0061120081?tag=thcdex-21');
     });
 
     it('should handle "bd" alias for Book Depository', async () => {
@@ -97,7 +97,7 @@ describe('Redirect Routes', () => {
         .get('/3gswbvkus/bd')
         .expect(301);
 
-      expect(response.headers.location).toBe('http://bookdepository.com/search?searchTerm=9780061120084&a_id=char');
+      expect(response.headers.location).toBe('https://www.amazon.co.uk/dp/0061120081?tag=thcdex-21');
     });
   });
 
@@ -107,7 +107,7 @@ describe('Redirect Routes', () => {
         .get('/3gswbvkus/amazon')
         .expect(301);
 
-      expect(response.headers.location).toBe('http://www.amazon.com/dp/0061120081?tag=chareads-20');
+      expect(response.headers.location).toBe('https://www.amazon.co.uk/dp/0061120081?tag=thcdex-21');
     });
   });
 
@@ -144,7 +144,7 @@ describe('Redirect Routes', () => {
         .get('/0061120081/amazon')
         .expect(301);
 
-      expect(response.headers.location).toBe('http://www.amazon.com/dp/0061120081?tag=chareads-20');
+      expect(response.headers.location).toBe('https://www.amazon.co.uk/dp/0061120081?tag=thcdex-21');
     });
   });
 });

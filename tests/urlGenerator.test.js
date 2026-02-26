@@ -9,27 +9,27 @@ describe('URL Generator Utils', () => {
 
     it('should generate Amazon URLs with affiliate tag', () => {
       const url = getLink('9780061120084', 'amazon');
-      expect(url).toBe('http://www.amazon.com/dp/0061120081?tag=chareads-20');
+      expect(url).toBe('https://www.amazon.co.uk/dp/0061120081?tag=thcdex-21');
     });
 
     it('should generate Book Depository URLs with affiliate', () => {
       const url = getLink('9780061120084', 'bookdepository');
-      expect(url).toBe('http://bookdepository.com/search?searchTerm=9780061120084&a_id=char');
+      expect(url).toBe('https://www.amazon.co.uk/dp/0061120081?tag=thcdex-21');
     });
 
     it('should generate Chareads URLs', () => {
       const url = getLink('3gswbvkus', 'chareads');
-      expect(url).toBe('http://char.reviews/book/3gswbvkus');
+      expect(url).toBe('https://char.reviews/book/3gswbvkus');
     });
 
     it('should default to chareads for unknown websites', () => {
       const url = getLink('3gswbvkus', 'unknown');
-      expect(url).toBe('http://char.reviews/book/3gswbvkus');
+      expect(url).toBe('https://char.reviews/book/3gswbvkus');
     });
 
     it('should default to chareads when no website specified', () => {
       const url = getLink('3gswbvkus');
-      expect(url).toBe('http://char.reviews/book/3gswbvkus');
+      expect(url).toBe('https://char.reviews/book/3gswbvkus');
     });
   });
 
